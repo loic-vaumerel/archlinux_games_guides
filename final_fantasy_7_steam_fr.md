@@ -1,12 +1,12 @@
 # Installation initiale
-Installez FF7 (la version Steam de 2013) et lancez-le une fois avec Steam, puis quittez.
-Le jeu doit être en Anglais (pour 7th Heaven) : dans Steam, clic droit sur FINAL FANASY VII (2013), puis Properties, dans General, Language = English
+- Installez FF7 (la version Steam de 2013) et lancez-le une fois avec Steam, puis quittez.
+- Le jeu doit être en Anglais (pour 7th Heaven) : dans Steam, clic droit sur FINAL FANASY VII (2013), puis Properties, dans General, Language = English
 
 # Installez 7th Heaven (lanceur mods)
-Télécharger 7thDeck (<> Code > Download Zip) : https://github.com/dotaxis/7thDeck
-Décompresser le Zip
-Lancer install.sh
-Lancez ensuite 7th Heaven depuis Steam, et non le jeu lui-même.
+- Télécharger 7thDeck (<> Code > Download Zip) : https://github.com/dotaxis/7thDeck
+- Décompresser le Zip
+- Lancer install.sh
+- Lancez ensuite 7th Heaven depuis Steam, et non le jeu lui-même.
 
 # Dans 7th Heaven
 - Installez les 7 plugins [Tsunamods] SYW Unified ... de Satsuki
